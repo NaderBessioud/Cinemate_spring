@@ -1,0 +1,50 @@
+###############################
+# Java / Spring Boot
+###############################
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.tmp
+
+###############################
+# IntelliJ IDEA / VSCode
+###############################
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+###############################
+# Maven
+###############################
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+
+###############################
+# Node / Angular
+###############################
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.env
+
+###############################
+# Sensitive files
+###############################
+
+src/main/resources/static/cinemate-e4c2b-037d223c9e9e.json
+.env
+*.key
+*.pem
+*.p12
+*.json
+
+###############################
+# OS files
+###############################
+.DS_Store
+Thumbs.db
